@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Omlet",
+    "ingredients": [
+      "jajko",
+      "sól",
+      "pieprz",
+      "masło"
+    ],
+    "url": null
+  },
+  {
+    "name": "Tosty z serem",
+    "ingredients": [
+      "chleb",
+      "ser żółty"
+    ],
+    "url": null
+  }
+]

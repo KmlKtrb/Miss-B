@@ -49,3 +49,14 @@ git config --local filter.nbstripout.clean '.venv/bin/python -m nbstripout --kee
 git config --local filter.nbstripout.smudge cat
 git config --local filter.nbstripout.required true
 ```
+
+
+## Dodawanie przepisów
+
+Dopisz swój przepis jako kolejny obiekt na końcu listy w [data/recipes.json](data/recipes.json). Oddziel wpisy przecinkiem. Baza na MVP ma zawierać łącznie 10–15 przepisów.
+
+- `name` to unikalna nazwa potrawy po polsku.
+- `ingredients` to lista wymaganych składników. Używaj małych liter i jednej podstawowej nazwy dla każdego produktu, np. „jajko”, „ser żółty”, „pomidor”. Uwzględnij też sól, pieprz i olej, jeśli przepis ich wymaga. Wyszukiwarka doliczy je do składników dostępnych w domu.
+- `url` to bezpośredni adres HTTPS do konkretnego przepisu. Wpisz `null`, jeśli linku jeszcze nie ma. Przed dodaniem linku sprawdź, czy składniki pasują do tej wersji dania.
+
+W liście składników wpisuj same nazwy produktów. Po potwierdzeniu listy bot zaproponuje do trzech potraw i wskaże brakujące składniki. Jeśli użytkownik potwierdzi, że ma któryś z nich, bot ponownie przeliczy dopasowanie. Link może pojawić się obok propozycji.
