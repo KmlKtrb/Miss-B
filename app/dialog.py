@@ -1,0 +1,1 @@
+# Pytania, potwierdzenie listy i inne odpowiedzi

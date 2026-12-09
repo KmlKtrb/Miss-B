@@ -1,18 +1,51 @@
 # Miss B – Meal Suggesting Super Bot
 
-Projekt Grupy 6 z przedmiotu Technologie Mowy. Planowany VoiceBot zapyta po polsku o składniki w lodówce, uwzględni podstawowe zapasy i zaproponuje do trzech potraw z lokalnej bazy. Zakres MVP i plan prac opisuje [Raport 1](Raport1.ipynb).
+Projekt Grupy 6 z przedmiotu Technologie Mowy. Planowany VoiceBot zapyta po polsku o składniki w lodówce, uwzględni podstawowe zapasy i zaproponuje do trzech potraw z lokalnej bazy. Zakres MVP i plan prac opisuje [Raport 1](Raport.ipynb).
 
 ## Środowisko
 
-Z katalogu repozytorium, używając Pythona 3.13 na macOS lub Linuksie:
+Projekt używa Pythona 3.14 i wspólnego pliku `requirements.txt`. Każdy tworzy własne `.venv` w katalogu repozytorium.
 
-```bash
-python3.13 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -c "from faster_whisper import WhisperModel; from piper_tts import PiperVoice"
+### Windows x64 (PowerShell)
+
+Zainstaluj [Python 3.14 dla Windows](https://www.python.org/downloads/windows/) i wykonaj:
+
+```powershell
+py -3.14 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+.\.venv\Scripts\python.exe -c "from faster_whisper.utils import download_model; download_model('base', output_dir='.models/whisper-base')"
+.\.venv\Scripts\python.exe -m piper_tts.download_voices --data-dir .models/piper pl_PL-gosia-medium
 ```
 
-Jeśli `.venv` już istnieje, wystarczy je aktywować i zainstalować zależności.
+### macOS i Linux
 
-[faster-whisper](https://github.com/SYSTRAN/faster-whisper) posłuży do transkrypcji polskiej mowy modelem `base`, a [Piper](https://github.com/OHF-Voice/piper1-gpl) do syntezy odpowiedzi. Modele pobiera się jednorazowo. Pełny dialog głosowy i wyszukiwarka przepisów są na etapie planowania.
+```bash
+python3.14 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+
+.venv/bin/python -c "from faster_whisper.utils import download_model; download_model('base', output_dir='.models/whisper-base')"
+.venv/bin/python -m piper_tts.download_voices --data-dir .models/piper pl_PL-gosia-medium
+```
+
+## <span style="color:red">Czyszczenie notatników przed commitem</span>
+
+Po sklonowaniu repozytorium i utworzeniu środowsika `.venv` skonfiguruj filtr Git w katalogu głównym. Przy `git add` filtr usuwa z zapisywanej wersji notatnika metadane.
+
+### Windows (PowerShell)
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install nbstripout
+git config --local filter.nbstripout.clean '.venv/Scripts/python.exe -m nbstripout --keep-id --extra-keys "metadata.kernelspec metadata.language_info.version"'
+git config --local filter.nbstripout.smudge cat
+git config --local filter.nbstripout.required true
+```
+
+### macOS i Linux
+
+```bash
+.venv/bin/python -m pip install nbstripout
+git config --local filter.nbstripout.clean '.venv/bin/python -m nbstripout --keep-id --extra-keys "metadata.kernelspec metadata.language_info.version"'
+git config --local filter.nbstripout.smudge cat
+git config --local filter.nbstripout.required true
+```

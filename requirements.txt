@@ -1,2 +1,4 @@
 faster-whisper==1.2.1
 piper-tts==1.9.0
+
+av<19

@@ -1,0 +1,1 @@
+# Odczyt bazy i polityka rankingu

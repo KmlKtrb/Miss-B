@@ -1,0 +1,1 @@
+# Rozpoznawanie nazw i roznych odmian składnikow
