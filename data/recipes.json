@@ -17,4 +17,105 @@
     ],
     "url": null
   }
+  {
+    "name": "Tosty premium default",
+    "ingredients":[
+      "chleb tostowy",
+      "ser tostowy",
+      "kabanosy",
+      "salami",
+      "oregano",
+      "sos czosnkowy",
+      "kukurydza" 
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium vege 1",
+    "ingredients":[
+      "chleb tostowy",
+      "ser tostowy",
+      "oregano",
+      "sos czosnkowy",
+      "kukurydza", 
+      "sałata"
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium vege lite",
+    "ingredients":[
+      "chleb tostowy",
+      "ser tostowy",
+      "oregano",
+      "sos czosnkowy",
+      "kukurydza" 
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium lite",
+    "ingredients":[
+      "chleb tostowy",
+      "ser tostowy",
+      "salami",
+      "oregano",
+      "sos czosnkowy"
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium lite 2",
+    "ingredients":[
+      "chleb tostowy",
+      "ser tostowy",
+      "kabanosy",
+      "salami",
+      "oregano",
+      "sos czosnkowy"
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium spice",
+    "ingredients":[
+      "chleb tostowy",
+      "ser z kawałkami ostrej papryki",
+      "kabanosy chili",
+      "salami chili",
+      "oregano",
+      "sos burgerowy",
+      "kukurydza"
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium spice lvl 2",
+    "ingredients":[
+      "chleb tostowy",
+      "ser z kawałkami ostrej papryki",
+      "kabanosy chili",
+      "salami chili",
+      "oregano",
+      "sos burgerowy",
+      "jalapeno",
+      "kukurydza"
+    ],
+    "url": null
+  }
+  {
+    "name": "Tosty premium spice extreme",
+    "ingredients":[
+      "chleb tostowy",
+      "ser z kawałkami ostrej papryki",
+      "kabanosy chili",
+      "salami chili",
+      "oregano",
+      "sos burgerowy",
+      "sos z papryczki carolina reaper",
+      "jalapeno",
+      "kukurydza"
+    ],
+    "url": null
+  }
 ]
